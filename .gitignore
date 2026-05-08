@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+*.pyc
+
+# Local runtime data
+accounts.xlsx
+tasks.db
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
